@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Celebrity Photo Booth",
+  "description": "Upload a photo of any person and generate a new image with them standing next to Neymar or Messi. Powered by Google Gemini.",
+  "requestFramePermissions": []
+}
